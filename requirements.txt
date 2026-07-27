@@ -1,0 +1,20 @@
+# Core (both implementations)
+numpy
+pandas
+matplotlib
+tqdm
+
+# CuPy implementation — pick the wheel matching your CUDA toolkit.
+# CUDA 12.x:
+cupy-cuda12x
+# CUDA 11.x: swap the line above for
+#   cupy-cuda11x
+
+# PyTorch reference implementation.
+# Install the CUDA build for your platform from https://pytorch.org/get-started/locally/
+# e.g. pip install torch --index-url https://download.pytorch.org/whl/cu121
+torch
+
+# Optional: cuDNN is loaded at runtime via ctypes (see cudnn_wrapper.py).
+# No pip package required — it ships with the CUDA toolkit / PyTorch wheels.
+# The code falls back to CuPy automatically when it is missing or errors.
